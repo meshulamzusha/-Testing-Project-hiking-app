@@ -1,0 +1,24 @@
+{
+  "name": "testing-project-hiking-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meshulamzusha/-Testing-Project-hiking-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/meshulamzusha/-Testing-Project-hiking-app/issues"
+  },
+  "homepage": "https://github.com/meshulamzusha/-Testing-Project-hiking-app#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
