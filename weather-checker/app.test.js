@@ -1,34 +1,33 @@
-import test, { before, after } from 'node:test';
+import test, { after, before, describe } from 'node:test';
 import assert from 'node:assert';
 import { app } from './app.js';
 
 
-test('POST /check-weather', async (t) => {
+describe('POST /check-wether', () => {
     let server;
     const PORT = 3000
 
-    t.before(() => {
+    before(() => {
         server = app.listen(PORT)
     })
 
-    t.after(() => {
+    after(() => {
         server.close()
     })
 
-    await t.test('should return json with safe: true and message: All conditions are good for hiking!', async () => {
+    test('should return json with safe: true and message: All conditions are good for hiking!', async () => {
         const res = await fetch('http://localhost:3000/check-wether', {
             method: "POST",
             headers: {
-                "Content-Type": "application/jsn"
+                "Content-Type": "application/json"
             },
             body: JSON.stringify({
                 temperature: 25,
-                windSpeed: 600
+                windSpeed: 45
             })
         })
 
-        // const data = await res.json()
-        console.log(res);
+        const data = await res.json()
         
         assert.deepEqual({
             "safe": true,
